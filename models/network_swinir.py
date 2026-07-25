@@ -492,7 +492,7 @@ class RSTB(nn.Module):
         return flops
 
 
-class PatchEmbed(nn.Module):
+class PatchEmbed(nn.Module): #done
     r""" Image to Patch Embedding
 
     Args:
@@ -812,7 +812,7 @@ class SwinIR(nn.Module):
         if self.upsampler == 'pixelshuffle':
             # for classical SR
             x = self.conv_first(x)
-            x = self.conv_after_body(self.forward_features(x)) + x
+            x = self.conv_after_body(self.forward_features(x))+x
             x = self.conv_before_upsample(x)
             x = self.conv_last(self.upsample(x))
         elif self.upsampler == 'pixelshuffledirect':
