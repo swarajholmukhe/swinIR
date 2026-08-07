@@ -99,16 +99,7 @@ The SwinIR model consists of three major stages:
 
 ---
 
-## 📊 Evaluation Metrics
 
-The model performance is evaluated using:
-
-- PSNR (Peak Signal-to-Noise Ratio)
-- SSIM (Structural Similarity Index)
-
-Higher values indicate better reconstruction quality.
-
----
 
 ## 📷 Example
 
@@ -153,27 +144,9 @@ python main_train_psnr.py
 
 ---
 
-## 📖 Paper
 
-**SwinIR: Image Restoration Using Swin Transformer**
 
-Authors:
-Jingyun Liang, Jiezhang Cao, Guolei Sun, Kai Zhang, Luc Van Gool, and Radu Timofte
 
-Conference:
-ICCV Workshops 2021
-
-Paper:
-https://arxiv.org/abs/2108.10257
-
----
-
-## 🙏 Acknowledgements
-
-This project is based on the official implementation of SwinIR by Jingyun Liang et al.
-
-Official Repository:
-https://github.com/JingyunLiang/SwinIR
 
 ---
 
